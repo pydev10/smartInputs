@@ -36,7 +36,7 @@ tracker's history, and returns it. The history remains available until you call
 - `inputs.all == "text"` is true when **every** saved answer matches.
 - Both are false when the history is empty.
 - You can also check several alternatives with membership syntax:
-  `inputs.any in ("exit", "quit")`.
+  `inputs.any in ["exit", "quit"]`.
 
 Each answer is compared as text. The selected module determines whether
 matching is case-sensitive and whether surrounding whitespace is ignored.

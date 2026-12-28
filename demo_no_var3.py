@@ -2,8 +2,8 @@ from inputs_strip import InputsTracker
 inputs = InputsTracker()
 
 while True:
-    user_input1 = inputs.ask("Type anything ('exit' to quit): ")
-    user_input2 = inputs.ask("Type anything ('exit' to quit): ")
+    inputs.ask("Type anything ('exit' to quit): ")
+    inputs.ask("Type anything ('exit' to quit): ")
     if inputs.any == "exit":
         print("\nExiting")
         break

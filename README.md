@@ -76,5 +76,10 @@ Each script prints a `PASSED` message if its assertions succeed.
 
 ## License
 
+Copyright (c) 2026 pydev10.
+
 This project is licensed under the GNU Affero General Public License,
-version 3 only (`AGPL-3.0-only`). See [LICENSE](LICENSE) for the full text.
+version 3 or (at your option) any later version (`AGPL-3.0-or-later`).
+See [LICENSE](LICENSE) for the full text. Applicable copyright law, including
+the Intellectual Property Code of the Philippines (Republic Act No. 8293), may
+also apply.

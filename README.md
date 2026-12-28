@@ -66,10 +66,10 @@ The repository includes standalone assertion-check scripts. Run them from the
 project directory:
 
 ```bash
-python testing_inputs1.py
-python testing_inputs2.py
-python testing_inputs3.py
-python testing_inputs4.py
+python3 testing_inputs1.py
+python3 testing_inputs2.py
+python3 testing_inputs3.py
+python3 testing_inputs4.py
 ```
 
 Each script prints a `PASSED` message if its assertions succeed.

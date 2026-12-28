@@ -1,3 +1,4 @@
+
 # smartInputs
 
 `smartInputs` is a small, dependency-free Python utility for checking multiple
@@ -73,6 +74,21 @@ python3 testing_inputs4.py
 ```
 
 Each script prints a `PASSED` message if its assertions succeed.
+
+### Scope & Limitations
+
+* **Strings (`str`) only:** Because `InputsTracker` wraps Python's built-in `input()`, all tracked values and comparisons must be strings (e.g., compare against `"5"`, not `5`). Numeric types like `int` or `float` are intentionally not supported.
+
+### Grab Only What You Need
+
+No packages, no config flags, and no unused code. Download just the single standalone file that matches your needs:
+
+| File | Behavior | Quick Fetch (`curl`) |
+| :--- | :--- | :--- |
+| **`lower_strip.py`** | Ignores case and whitespace | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/lower_strip.py` |
+| **`inputs_lower.py`** | Ignores case only | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_lower.py` |
+| **`inputs_strip.py`** | Ignores leading/trailing spaces only | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_strip.py` |
+| **`inputs_tracker.py`** | Exact string match (no normalization) | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_tracker.py` |
 
 ## License
 

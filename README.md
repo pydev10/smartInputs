@@ -94,8 +94,7 @@ No packages, no config flags, and no unused code. Download just the single stand
 
 Copyright (c) 2026 pydev10.
 
-This project is licensed under the GNU Affero General Public License,
-version 3 or (at your option) any later version (`AGPL-3.0-or-later`).
+This project is licensed under **`LicenseRef-PolyForm-Internal-Use-1.0.0`**.
 See [LICENSE](LICENSE) for the full text. Applicable copyright law, including
 the Intellectual Property Code of the Philippines (Republic Act No. 8293), may
 also apply.

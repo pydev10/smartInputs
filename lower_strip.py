@@ -1,4 +1,4 @@
-# smartInputs - https://github.com
+# smartInputs - https://github.com/pydev10/smartInputs
 # Copyright (c) 2026 pydev10
 # SPDX-License-Identifier: LicenseRef-PolyForm-Internal-Use-1.0.0
 

@@ -1,3 +1,7 @@
+# smartInputs - https://github.com/pydev10/smartInputs
+# Copyright (c) 2026 pydev10
+# SPDX-License-Identifier: LicenseRef-PolyForm-Internal-Use-1.0.0
+
 # Tracks input history for `inputs.ask()`, `inputs.all`, and `inputs.any` (strip version)
 class _InputMatcher:
     def __init__(self, history, match_all):
@@ -5,14 +9,20 @@ class _InputMatcher:
         self.match_all = match_all
 
     def __eq__(self, value):
-        if not self.history:
+        if not self.history or not isinstance(value, str):
             return False
 
         value = value.strip()
 
         if self.match_all:
-            return all(answer.strip() == value for answer in self.history)
-        return any(answer.strip() == value for answer in self.history)
+            return all(
+                isinstance(answer, str) and answer.strip() == value
+                for answer in self.history
+            )
+        return any(
+            isinstance(answer, str) and answer.strip() == value
+            for answer in self.history
+        )
 
 class InputsTracker:
     def __init__(self):

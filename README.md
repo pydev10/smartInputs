@@ -31,6 +31,29 @@ inputs.reset()
 tracker's history, and returns it. The history remains available until you call
 `reset()`.
 
+## Using the modules in your project
+
+Copy the module you choose into the same folder as the Python script that imports
+it. For example, if `inputs_lower.py` is used by `app.py`, keep both files in
+the same project directory:
+
+```text
+my-project/
+├── app.py
+└── inputs_lower.py
+```
+
+Then run the script from that directory:
+
+```bash
+python3 app.py
+```
+
+Python can find the module in this setup because it searches the directory
+containing the running script. If you place the module elsewhere, add that
+module's directory to `PYTHONPATH` or package/import it from a location visible
+to Python. The standalone module must remain available at runtime.
+
 ## Matching inputs
 
 - `inputs.any == "text"` is true when **at least one** saved answer matches.
@@ -64,16 +87,31 @@ from inputs_tracker import InputsTracker
 ## Run the checks
 
 The repository includes standalone assertion-check scripts. Run them from the
-project directory:
+project root with Python's module mode:
 
 ```bash
-python3 testing_inputs1.py
-python3 testing_inputs2.py
-python3 testing_inputs3.py
-python3 testing_inputs4.py
+python3 -m Tests.testing_inputs1
+python3 -m Tests.testing_inputs2
+python3 -m Tests.testing_inputs3
+python3 -m Tests.testing_inputs4
 ```
 
 Each script prints a `PASSED` message if its assertions succeed.
+
+## Run the demos
+
+The repository also includes interactive demo scripts. Run them from the project
+root with Python's module mode so they can import the matching module:
+
+```bash
+python3 -m Demos.inputs_demo1
+python3 -m Demos.inputs_demo2
+python3 -m Demos.inputs_demo3
+python3 -m Demos.inputs_demo4
+```
+
+Additional demos without the `inputs_` prefix are available in `Demos/` and
+follow the same pattern.
 
 ### Scope & Limitations
 

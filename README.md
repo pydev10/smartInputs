@@ -133,6 +133,6 @@ No packages, no config flags, and no unused code. Download just the single stand
 Copyright (c) 2026 pydev10.
 
 This project is licensed under **`LicenseRef-PolyForm-Internal-Use-1.0.0`**.
-See [LICENSE.md](LICENSE) for the full text. Applicable copyright law, including
+See [LICENSE.md](LICENSE.md) for the full text. Applicable copyright law, including
 the Intellectual Property Code of the Philippines (Republic Act No. 8293), may
 also apply.

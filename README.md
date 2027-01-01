@@ -123,10 +123,10 @@ No packages, no config flags, and no unused code. Download just the single stand
 
 | File | Behavior | Quick Fetch (`curl`) |
 | :--- | :--- | :--- |
-| **`lower_strip.py`** | Ignores case and whitespace | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/lower_strip.py` |
-| **`inputs_lower.py`** | Ignores case only | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_lower.py` |
-| **`inputs_strip.py`** | Ignores leading/trailing spaces only | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_strip.py` |
-| **`inputs_tracker.py`** | Exact string match (no normalization) | `curl -O https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_tracker.py` |
+| **`lower_strip.py`** | Ignores case and whitespace | `curl -fO https://raw.githubusercontent.com/pydev10/smartInputs/main/lower_strip.py` |
+| **`inputs_lower.py`** | Ignores case only | `curl -fO https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_lower.py` |
+| **`inputs_strip.py`** | Ignores leading/trailing spaces only | `curl -fO https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_strip.py` |
+| **`inputs_tracker.py`** | Exact string match (no normalization) | `curl -fO https://raw.githubusercontent.com/pydev10/smartInputs/main/inputs_tracker.py` |
 
 ## License
 
